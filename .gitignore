@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Expo / build artifacts
+.expo/
+dist/
+web-build/
+
+# Local tooling and agent data
+.tools/
+.workbuddy/
+.vscode/
+.idea/
+
+# Binary releases (APK/AAB/IPA kept locally; GitHub file-size limit is 100 MB)
+*.apk
+*.aab
+*.ipa
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS / logs
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

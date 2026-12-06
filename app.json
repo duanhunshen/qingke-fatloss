@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "轻刻",
+    "slug": "qingke-fatloss",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#16A34A"
+    },
+    "version": "2.2.2",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.qingti.fatloss"
+    },
+    "android": {
+      "package": "com.qingti.fatloss",
+      "versionCode": 28
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-widgets",
+        {
+          "enableAndroid": true,
+          "widgets": [
+            {
+              "name": "QingkeOverviewWidget",
+              "displayName": "今日总览",
+              "description": "今日热量收支、预估体重与目标进度",
+              "ios": {
+                "supportedFamilies": ["systemMedium"]
+              },
+              "android": {
+                "minWidth": 300,
+                "minHeight": 110,
+                "targetCellWidth": 4,
+                "targetCellHeight": 2,
+                "resizeMode": "none",
+                "initialLayout": "src/widgets/qingke-overview.android.js"
+              }
+            },
+            {
+              "name": "QingkeCompactWidget",
+              "displayName": "今日进度",
+              "description": "2×2 极简环形进度",
+              "ios": {
+                "supportedFamilies": ["systemSmall"]
+              },
+              "android": {
+                "minWidth": 110,
+                "minHeight": 110,
+                "targetCellWidth": 2,
+                "targetCellHeight": 2,
+                "resizeMode": "none",
+                "initialLayout": "src/widgets/qingke-compact.android.js"
+              }
+            }
+          ]
+        }
+      ],
+      "expo-background-task"
+    ]
+  }
+}
